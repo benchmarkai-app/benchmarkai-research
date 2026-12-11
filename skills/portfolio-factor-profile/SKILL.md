@@ -9,7 +9,14 @@ Use the installed authenticated `analyze_portfolio_factors` tool for every facto
 
 ## Check availability
 
-Check the available tools before collecting holdings. If the shared factor tool is absent or sign-in is unavailable, explain the observed setup limitation, offer [the CSV template](assets/holdings-template.csv) if useful, and stop analysis. Do not send holdings elsewhere, use local calculations, or claim a profile. A package alone does not provide the tool or Research access.
+Check the available tools before collecting holdings. If the shared factor tool is absent or sign-in is unavailable, explain the observed setup limitation, offer the CSV template below if useful, and stop analysis. Do not send holdings elsewhere, use local calculations, or claim a profile. A package alone does not provide the tool or Research access.
+
+```csv
+ticker,weight_pct
+AAPL,50
+MSFT,40
+CASH,10
+```
 
 ## Interpret and preview one input
 
