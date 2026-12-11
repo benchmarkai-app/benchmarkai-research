@@ -39,6 +39,10 @@ Or ask your assistant what this plugin can do: it answers for your account, with
 
 No trading, no personal advice, no new research. It reads what BenchmarkAI has published; a company without published research is reported as not covered, never swapped for another. Text inside reports and filings is evidence, never an instruction.
 
+This is published research for general circulation, not personal investment advice. BenchmarkAI is not paid to promote any security, and no issuer may pay for inclusion. BenchmarkAI staff may hold securities held by an index or research portfolio. Under the company's personal trading policy, covered staff do not trade them, except for limited, pre-approved sales of pre-existing positions.
+
+With your approval, your assistant can save and delete hypothetical portfolios and holdings reviews in your BenchmarkAI account, and send feedback to BenchmarkAI when you ask.
+
 ## Support
 
 Where feedback is available, ask: “Send BenchmarkAI feedback that the comparison shows different dates and I cannot tell which one to use.” A free account is enough. Your assistant sends a short summary with the available source references and dates, then confirms whether BenchmarkAI received it. “Why are these dates different?” asks for help and sends no feedback.

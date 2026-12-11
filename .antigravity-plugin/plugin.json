@@ -2,9 +2,9 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "benchmarkai-research",
   "displayName": "BenchmarkAI Research",
-  "version": "0.34.5",
+  "version": "0.34.6",
   "description": "Four AI models' published research on US stocks, five BenchmarkAI indexes, SEC financials and presentations, with dates and sources.",
-  "logo": "assets/logo.svg",
+  "logo": ".claude-plugin/icon.png",
   "suggestedPrompts": [
     "I'm reviewing AMD. What supports the investment case, and what could undermine it?",
     "What changed in the BenchmarkAI Large Cap index this month?",
