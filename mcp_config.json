@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "research": {
+      "url": "https://www.benchmarkai.app/api/mcp"
+    }
+  }
+}

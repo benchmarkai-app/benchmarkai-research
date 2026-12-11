@@ -1,0 +1,28 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "benchmarkai-research",
+  "displayName": "BenchmarkAI Research",
+  "version": "0.34.2",
+  "description": "Four AI models' published research on US stocks, five BenchmarkAI indexes, SEC financials and presentations, with dates and sources.",
+  "logo": "assets/icon-512.png",
+  "suggestedPrompts": [
+    "I'm reviewing AMD. What supports the investment case, and what could undermine it?",
+    "What changed in the BenchmarkAI Large Cap index this month?",
+    "Review my holdings against the research: AAPL 20%, MSFT 20%, AMD 15%, JPM 15%, KO 13%, PG 13%, cash 4%."
+  ],
+  "author": {
+    "name": "BenchmarkAI",
+    "email": "support@benchmarkai.app",
+    "url": "https://www.benchmarkai.app"
+  },
+  "homepage": "https://www.benchmarkai.app/agents/plugin",
+  "license": "Apache-2.0",
+  "keywords": [
+    "finance",
+    "equities",
+    "investing",
+    "sec-filings",
+    "indexes",
+    "research"
+  ]
+}

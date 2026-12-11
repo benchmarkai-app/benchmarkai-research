@@ -1,0 +1,10 @@
+{
+  "name": "benchmarkai-research",
+  "version": "0.34.2",
+  "description": "ChatGPT, Claude, Gemini and Grok's published research on US stocks, with SEC financials, official presentations and five BenchmarkAI indexes.",
+  "mcpServers": {
+    "benchmarkai-research": {
+      "httpUrl": "https://www.benchmarkai.app/api/mcp"
+    }
+  }
+}
