@@ -3,7 +3,7 @@
   "name": "app.benchmarkai/research",
   "title": "BenchmarkAI Research",
   "description": "ChatGPT, Claude, Gemini and Grok's published research on US stocks, with dates and sources.",
-  "version": "3.15.1",
+  "version": "3.15.3",
   "websiteUrl": "https://www.benchmarkai.app/agents/plugin",
   "icons": [
     {

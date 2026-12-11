@@ -1,3 +1,6 @@
+interface:
+  display_name: "Portfolio factor profile"
+  short_description: "Compare portfolio factor exposures with the S&P 500."
 dependencies:
   tools:
     - type: "mcp"

@@ -1,6 +1,6 @@
 ---
 name: guided-research
-description: Build a private hypothetical portfolio with BenchmarkAI’s creation method: one confirmed brief, several themes with full watchlists, a quantitative screen per theme, researched candidates, justified construction and a saved playbook another chat can resume. Use for creating a model portfolio. Check that the connection offers portfolio building before announcing any work.
+description: "Build a private hypothetical portfolio with BenchmarkAI’s creation method: one confirmed brief, several themes with full watchlists, a quantitative screen per theme, researched candidates, justified construction and a saved playbook another chat can resume. Use for creating a model portfolio. Check that the connection offers portfolio building before announcing any work."
 metadata:
   version: "2.6.8"
 ---

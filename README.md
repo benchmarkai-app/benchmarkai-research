@@ -17,10 +17,13 @@ All of this is free with a BenchmarkAI account, for your own use, with the full 
 
 Connect your BenchmarkAI account in your assistant's connector settings and sign in on the page it opens. A free account is enough. Then ask about a company you follow.
 
-- **Claude web**: add a custom connector in Customize → Connectors, and sign in.
+- **Claude web**: add BenchmarkAI Research from Claude's directory where it is listed, or add a custom connector in Customize → Connectors, and sign in.
 - **Claude Code**: add the connection from the terminal, then sign in from the connection list.
 - **ChatGPT (web)**: add BenchmarkAI Research as a connection and sign in. ChatGPT keeps the tool list it saw when you connected: after a BenchmarkAI update, open Settings → Plugins, select the connection and choose Refresh tools.
 - **ChatGPT (desktop)**: use the connection added in ChatGPT (web), or add it to the local configuration the desktop app shares with the Codex CLI, then sign in.
+- **Gemini**: add BenchmarkAI as a custom app in Settings → Personal Intelligence → Connected Apps on the web, and sign in. The connection carries over to the Gemini mobile app.
+- **Gemini CLI**: install the extension, or add the connection from the terminal, then sign in.
+- **Google Antigravity**: install this plugin, or add the connection under Customizations → MCP Servers, then sign in.
 
 With a Work seat, sign in through your firm; if you connected personally, reconnect through your firm.
 
