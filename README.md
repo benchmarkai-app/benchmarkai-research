@@ -41,15 +41,12 @@ No trading, no personal advice, no new research. It reads what BenchmarkAI has p
 
 This is published research for general circulation, not personal investment advice. BenchmarkAI is not paid to promote any security, and no issuer may pay for inclusion. BenchmarkAI staff may hold securities held by an index or research portfolio. Under the company's personal trading policy, covered staff do not trade them, except for limited, pre-approved sales of pre-existing positions.
 
-With your approval, your assistant can save and delete hypothetical portfolios and holdings reviews in your BenchmarkAI account, and send feedback to BenchmarkAI when you ask.
+With your approval, your assistant can save and delete hypothetical portfolios and holdings reviews in your BenchmarkAI account.
 
 ## Support
 
-Where feedback is available, ask: “Send BenchmarkAI feedback that the comparison shows different dates and I cannot tell which one to use.” A free account is enough. Your assistant sends a short summary with the available source references and dates, then confirms whether BenchmarkAI received it. “Why are these dates different?” asks for help and sends no feedback.
+For help or feedback, visit https://www.benchmarkai.app/contact or email support@benchmarkai.app. Include the affected feature, date and source reference if available. Leave out chat transcripts, full reports, holdings, passwords and sign-in codes.
 
-Feedback is private to authorized support staff. Leave out chat transcripts, full reports, portfolio details, passwords and sign-in codes. A receipt includes a reference you can use when contacting support; it promises no reply or fix. If receipt is uncertain, your assistant can retry the same report without creating a duplicate.
-
-If feedback is unavailable or you cannot connect, use https://www.benchmarkai.app/contact or support@benchmarkai.app. Include the affected feature, date, source reference and a short description.
 Privacy: https://www.benchmarkai.app/privacy. Terms: https://www.benchmarkai.app/terms.
 
 Licensed under the Apache License, Version 2.0 (see `LICENSE`). The hosted service, its data and the published research are not part of this package and are not covered by that licence.
